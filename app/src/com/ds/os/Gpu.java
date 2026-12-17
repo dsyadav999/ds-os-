@@ -81,7 +81,7 @@ final class Gpu {
         static DriverMode current(Context c) {
             String saved = c.getSharedPreferences("panel", Context.MODE_PRIVATE).getString(PREF, AUTO.name());
             try { return valueOf(saved); }
-            catch (IllegalArgumentException e) { return HZ60; }
+            catch (IllegalArgumentException e) { return AUTO; }
         }
 
         void save(Context c) {
